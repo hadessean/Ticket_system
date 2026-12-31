@@ -1,0 +1,19 @@
+# Requires an Ingress controller. Change the host to your DNS name.
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: ticket-booking
+  namespace: ticket-booking
+spec:
+  ingressClassName: nginx
+  rules:
+    - host: tickets.example.com
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: ticket-booking
+                port:
+                  number: 80

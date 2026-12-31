@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SeatWave — Movie Tickets</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="/">◉ SeatWave</a><span class="tag">MOVIE TICKETS</span></header>
+<main>
+  <section class="hero">
+    <div><p class="eyebrow">YOUR NIGHT. YOUR SEAT.</p><h1>Big screen moments<br><span>start here.</span></h1>
+    <p class="sub">Pick a movie, choose your seats, and make it a night to remember.</p></div>
+    <div class="hero-art"><div class="orb"></div><div class="ticket">ADMIT<br><b>ONE</b><small>GOOD TIMES AHEAD</small></div></div>
+  </section>
+  <section class="section"><div class="section-head"><div><p class="eyebrow">NOW SHOWING</p><h2>Find your movie</h2></div><span class="muted">Select a show to view seats</span></div>
+    <div id="shows" class="show-grid"><p>Loading shows…</p></div>
+  </section>
+  <section id="booking" class="booking-panel hidden">
+    <div class="section-head"><div><p class="eyebrow">MAKE IT YOURS</p><h2 id="selected-title">Choose your seats</h2></div><span id="show-meta" class="muted"></span></div>
+    <div class="screen">SCREEN THIS WAY</div>
+    <div id="seat-map" class="seat-map"></div>
+    <div class="legend"><span><i class="available"></i>Available</span><span><i class="selected"></i>Selected</span><span><i class="booked"></i>Booked</span></div>
+    <div class="checkout"><div><label for="customer">Your name</label><input id="customer" maxlength="100" placeholder="Enter your name"></div>
+      <div class="summary"><span id="selection">No seat selected</span><b id="total">₹0</b></div>
+      <button id="book-btn" disabled>Confirm booking</button></div>
+    <p id="notice" role="status"></p>
+  </section>
+</main>
+<footer>SeatWave · A Kubernetes-ready ticket booking demo</footer>
+<script src="/static/app.js"></script>
+</body></html>
